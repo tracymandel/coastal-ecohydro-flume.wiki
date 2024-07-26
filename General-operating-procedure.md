@@ -4,12 +4,12 @@ With the current reservoir storage, the flume cannot be run at a deep, fast flow
 
 It should be noted that once the flume is running at a deeper water depth, if it is stopped abruptly, it will drain by gravity and the reservoir tank will overflow. The flume therefore needs to be gradually drained while gradually spinning down the flow. (The installation of an in-ground reservoir or additional above-ground storage would help alleviate this challenge – but for now, the following procedure must be followed.)
 
-# Filling the tank from the wall tap:
+# Filling the tank from the wall tap
 1. Place PVC pipe “collar” in the flume inlet. This will ensure that the flume tank itself can be filled several inches without immediately draining by gravity to the reservoir.
 2. Check that red hose is connected to the wall tap and the open end is secured in the reservoir or flume tank (e.g. with a clamp).
 3. Slowly open valve on wall source of tap water.
 
-# Running the flume:
+# Running the flume
 1. Verify basic drive settings:
     - Confirm that the drive is set to "Local" (LOC) instead of "Remote" (REM) control.
     - Confirm that the impeller rotation director is set to clockwise (top of display, next to LOC).
@@ -18,7 +18,7 @@ It should be noted that once the flume is running at a deeper water depth, if it
     - Use up/down arrows to adjust rpm to relatively low frequency (e.g. 200 rpm), then press the green “start” button
     - Use the flow meter on the wall to verify that selected rpm is yielding the desired flow rate.
 
-# Shutting down the flume:
+# Shutting down the flume
 1. Verify that components are in place (e.g. PVC inlet collar) so that when stopped, the downstream reservoir will not overflow.
 2. Turn off the drives/pumps.
 3. If draining, place the Water Bug sump pump in the reservoir or flume tank, and lay out the connected hose to an appropriate drain.
