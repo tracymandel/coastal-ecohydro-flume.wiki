@@ -21,6 +21,7 @@ It should be noted that once the flume is running at a deeper water depth, if it
 # Shutting down the flume
 1. Verify that components are in place (e.g. PVC inlet collar) so that when stopped, the downstream reservoir will not overflow.
 2. Turn off the drives/pumps.
+    - Press the red "stop button" on each drive, and confirm that the current draw on each drive is 0.0 Amps (check drive displays).
 3. If draining, place the Water Bug sump pump in the reservoir or flume tank, and lay out the connected hose to an appropriate drain.
     - Drain options include outdoors to the parking lot, into the nearby men's locker room shower, etc. The floor drain is currently clogged and does not drain quickly enough to support draining by pump.
     - Check with John Ahern or others about where to drain if there have been seed particles, certain types of dye, etc. added to the water.
